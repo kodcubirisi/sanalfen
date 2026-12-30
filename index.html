@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sanal Fen Laboratuvarı 8</title>
+<meta name="claude:search" content="8. sınıf için üç boyutlu sanal fen laboratuvarı. Öğretmen ve öğrenciler deneyi sesli anlatır, öğrenci aynı deneyi kendisi yapar, yanlışlarının sonucunu görür. Laboratuvar araçları tanıtımı, araç tanıma sınavı, serbest deney masası ve öğrenci kayıtları içerir. 3D science lab simulator, virtual chemistry and physics experiments.">
+<meta name="theme-color" content="#0f3d45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+<canvas id="sahne" aria-label="Üç boyutlu fen laboratuvarı"></canvas>
+<header id="ust" hidden>
+ <button id="bGeri" class="yuvarlak" aria-label="Geri"></button>
+ <strong id="baslik"></strong>
+ <span class="bosluk"></span>
+ <button id="bSes" class="yuvarlak" aria-label="Sesi aç veya kapat"></button>
+ <button id="bAyar" class="yuvarlak" aria-label="Ayarlar"></button>
+ <button id="bTam" class="yuvarlak" aria-label="Tam ekran"></button>
+</header>
+<div id="altyazi" aria-live="polite" hidden><b></b><span></span></div>
+<section id="panel" hidden></section>
+<main id="tam" hidden></main>
+<div id="bildirim" role="status" hidden></div>
+<div id="pencere" hidden><div class="kutu" role="dialog" aria-modal="true"></div></div>
+<div id="yukleme"><p>Laboratuvar hazırlanıyor</p><i></i></div>
+<noscript>Bu uygulama için tarayıcında JavaScript açık olmalı.</noscript>
+<script src="lib/three.min.js"></script>
+<script src="js/veri-deneyler.js"></script>
+<script src="js/veri-araclar.js"></script>
+<script src="js/kayit.js"></script>
+<script src="js/ses.js"></script>
+<script src="js/cam.js"></script>
+<script src="js/sahne.js"></script>
+<script src="js/deney3b.js"></script>
+<script src="js/araclar3b.js"></script>
+<script src="js/serbest.js"></script>
+<script src="js/ekran.js"></script>
+</body>
+</html>
